@@ -1132,6 +1132,25 @@ const css=`.cm-tabs{display:flex;background:var(--cd);border-radius:30px;padding
 .cm-g{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}.cm-g.two{grid-template-columns:1fr 1fr}.cm-g span{border-radius:12px;padding:7px 10px;font-size:12px}.cm-g b{display:block;font-size:15px}`;
 document.head.insertAdjacentHTML('beforeend','<style>'+css+'</style>');
 draw();})();</script>
+<script>;(()=>{/* colourful opening, login and first-time pages */
+const S='body.st';
+let c=`${S},${S} #app{background:linear-gradient(160deg,#4f46e5,#9333ea 35%,#db2777 68%,#f97316)!important}
+${S} .start{background:transparent!important;min-height:100vh;box-sizing:border-box;color:#fff}
+${S} .start h1 span{color:#fde047!important}
+${S} .start .ic{background:linear-gradient(135deg,#22d3ee,#2563eb)!important;color:#fff!important;box-shadow:0 8px 20px #0004}
+${S} .start .bar{background:#ffffff40!important}${S} .start .bar i{background:linear-gradient(90deg,#86efac,#fde047,#fdba74)!important}
+${S} .start button{border:0!important;color:#1e1b4b!important;font-weight:800;box-shadow:0 5px 0 #0003!important}
+${S} .start button.opt:nth-of-type(5n+1){background:linear-gradient(110deg,#fef08a,#fdba74)!important}
+${S} .start button.opt:nth-of-type(5n+2){background:linear-gradient(110deg,#a5f3fc,#93c5fd)!important}
+${S} .start button.opt:nth-of-type(5n+3){background:linear-gradient(110deg,#bbf7d0,#5eead4)!important}
+${S} .start button.opt:nth-of-type(5n+4){background:linear-gradient(110deg,#fbcfe8,#d8b4fe)!important}
+${S} .start button.opt:nth-of-type(5n){background:linear-gradient(110deg,#e9d5ff,#c7d2fe)!important}
+${S} .start button.opt[aria-pressed=true]{outline:4px solid #fff;outline-offset:-4px}
+${S} .start button.big{background:linear-gradient(110deg,#16a34a,#059669)!important;color:#fff!important}
+${S} .start button.opt *{color:#1e1b4b}${S} .start small,${S} .start p{color:#fff!important;opacity:1}`;
+document.head.insertAdjacentHTML('beforeend','<style>'+c+'</style>');
+const prev=draw;draw=function(){prev();document.body.classList.toggle('st',!!document.querySelector('#app .start'))};
+draw();})();</script>
 
 <script>
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
